@@ -1344,6 +1344,7 @@ alibabacloud.com.hk
 alibabacloud.com.my
 alibabacloud.com.sg
 alibabacloud.com.tw
+alibabacloudsso.com
 alicloud.com
 alienware.ae
 alienware.at
@@ -9558,7 +9559,6 @@ full:api.viu.now.com
 full:apkmirror.disqus.com
 full:apl-hamivideo.cdn.hinet.net
 full:apple-tv-plus-press.apple.com
-full:apple.com.akadns.net
 full:appleworldwidedeveloper.hb-api.omtrdc.net
 full:appleworldwidedeveloper.sc.omtrdc.net
 full:appsgenaiserver-pa.clients.google.com
@@ -9610,7 +9610,6 @@ full:clients1.google.com
 full:cloudaicompanion.googleapis.com
 full:cloudcode-pa.googleapis.com
 full:cloudsync-prod.s3.amazonaws.com
-full:configuration-lb.ls-apple.com.akadns.net
 full:copilot-proxy.githubusercontent.com
 full:copilot-telemetry-service.githubusercontent.com
 full:copilot-telemetry.githubusercontent.com
@@ -9923,7 +9922,6 @@ full:psg-int-eastus.cloudapp.net
 full:pubg1.battleye.com
 full:public-us-pingsx.api.clonoth.com
 full:publicca.googleapis.com
-full:push-apple.com.akadns.net
 full:pvr-hamivideo.cdn.hinet.net
 full:q676790b.pmhcjk.com
 full:qualcomm.sc.omtrdc.net
@@ -10276,7 +10274,6 @@ full:wwis-dubc1-vip96.adobe.com
 full:wwis-dubc1-vip97.adobe.com
 full:wwis-dubc1-vip98.adobe.com
 full:wwis-dubc1-vip99.adobe.com
-full:www-cdn.icloud.com.akadns.net
 full:www.microsoft.com
 full:www.quora.com.cdn.cloudflare.net
 full:xtls.github.io
