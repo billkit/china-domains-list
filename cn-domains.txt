@@ -290,7 +290,6 @@ domain:027chx.com
 domain:027cloud.com
 domain:027dir.com
 domain:027eat.com
-domain:027hpedu.com
 domain:027hpit.com
 domain:027htxt.com
 domain:027hxzy.com
@@ -1004,7 +1003,6 @@ domain:1000fun.com
 domain:1000my.com
 domain:1000phone.com
 domain:1000phone.net
-domain:1000plan.org
 domain:1000qm.vip
 domain:1000qs.com
 domain:1000su.com
@@ -1782,7 +1780,6 @@ domain:16838.com
 domain:1685188.com
 domain:1686888.com
 domain:1688.com
-domain:1688.xn--unup4y
 domain:1688.xn--vhquv
 domain:16885.com
 domain:16886000.com
@@ -3386,7 +3383,6 @@ domain:3500.com
 domain:350200.com
 domain:3503.com
 domain:35091.cc
-domain:350abc.net
 domain:350c.com
 domain:3516w.com
 domain:35195.vip
@@ -4862,7 +4858,6 @@ domain:51lingji.com
 domain:51link.com
 domain:51liucheng.com
 domain:51losangeles.com
-domain:51lxrc.com
 domain:51lzr.com
 domain:51mag.com
 domain:51maiquan.com
@@ -5138,7 +5133,6 @@ domain:51zywl.com
 domain:51zyzy.com
 domain:51zzyjs.com
 domain:52-ic.com
-domain:52.vip
 domain:520.com
 domain:520.net
 domain:520.skin
@@ -7123,7 +7117,6 @@ domain:800mei.net
 domain:800pharm.com
 domain:800tuan.com
 domain:800tzw.com
-domain:800vdc.com
 domain:800wen.com
 domain:800xiaoshuo.com
 domain:800xs.net
@@ -7154,7 +7147,6 @@ domain:8090yxs.com
 domain:80982.org
 domain:80baicai.biz
 domain:80bi.com
-domain:80cz.net
 domain:80data.net
 domain:80day.com
 domain:80dongli.com
@@ -7384,7 +7376,6 @@ domain:87130000.com
 domain:87131.vip
 domain:87161.vip
 domain:87188718.com
-domain:8732365.com
 domain:8756s.com
 domain:875902.vip
 domain:8767.com
@@ -7407,7 +7398,6 @@ domain:87vr.com
 domain:87yy.com
 domain:88-z.com
 domain:88.com
-domain:880.net
 domain:8800.org
 domain:880022.com
 domain:880331.net
@@ -8238,7 +8228,6 @@ domain:987dns.com
 domain:987you.com
 domain:98809.com
 domain:98892.com
-domain:988dns.com
 domain:988sl.com
 domain:9891.com
 domain:989198.com
@@ -10039,7 +10028,6 @@ domain:aixuangu.cloud
 domain:aixue.net
 domain:aixuebanban.com
 domain:aixueche.com
-domain:aixuedai.com
 domain:aixuejun.com
 domain:aixuekku.com
 domain:aixuetang.com
@@ -10071,7 +10059,6 @@ domain:aiyohoo.com
 domain:aiyong.work
 domain:aiyongaiwan.com
 domain:aiyoubucuo.com
-domain:aiyoumi.com
 domain:aiyouxi.com
 domain:aiyouzj.com
 domain:aiyoweia.com
@@ -10567,7 +10554,6 @@ domain:allmed-china.com
 domain:allmei.com
 domain:allnow.com
 domain:alloyteam.com
-domain:allpay.xin
 domain:allpayx.com
 domain:allpku.com
 domain:allposs.com
@@ -11495,7 +11481,6 @@ domain:aqc100.com
 domain:aqd-tv.com
 domain:aqdcdn.com
 domain:aqdesk.com
-domain:aqdstatic.com
 domain:aqdtgc.com
 domain:aqee.net
 domain:aqfen.com
@@ -13298,7 +13283,6 @@ domain:baozun.com
 domain:baozy.com
 domain:baping.com
 domain:baqi28.com
-domain:baqiu.com
 domain:barjiang.com
 domain:barlosi.com
 domain:barman.vip
@@ -23113,7 +23097,6 @@ domain:colineapp.com
 domain:colinker.com
 domain:colipu.com
 domain:collaborate.download.prss.microsoft.com
-domain:collaborateppe.download.prss.microsoft.com
 domain:collect-med.com
 domain:college-ing.com
 domain:college.globalsign.com
@@ -24203,7 +24186,6 @@ domain:crazyming.com
 domain:crazymoneys.com
 domain:crazyones.world
 domain:crazyphper.com
-domain:crazypm.com
 domain:crazyrtc.com
 domain:crazywong.com
 domain:crbbg.com
@@ -25433,7 +25415,6 @@ domain:d7w.net
 domain:d8th.com
 domain:d99net.net
 domain:d9b5cc7f82ccfc18.com
-domain:d9j8.com
 domain:d9js.com
 domain:d9k99.com
 domain:d9ym.com
@@ -27483,6 +27464,7 @@ domain:discuz.vip
 domain:discuzfans.net
 domain:discuzlab.com
 domain:disenjn.com
+domain:dishang.com
 domain:dishen.com
 domain:dishuge.com
 domain:dishuizhijia.com
@@ -30353,7 +30335,6 @@ domain:ejoy365.com
 domain:ejoy365hk.com
 domain:ejrfood.com
 domain:ejsoon.win
-domain:ejtsyc.com
 domain:eju.com
 domain:ejuhome.com
 domain:ejustcn.com
@@ -31296,7 +31277,6 @@ domain:ewtp.org
 domain:ewu.cc
 domain:ewuzhen.com
 domain:ewytek.com
-domain:ewzqsyuc.link
 domain:ex-silver.com
 domain:ex-starch.com
 domain:ex360.com
@@ -33765,7 +33745,6 @@ domain:ftourcn.com
 domain:ftp.pet
 domain:ftsafe.com
 domain:ftsfund.com
-domain:ftsup.com
 domain:ftswcc.com
 domain:fttrs.com
 domain:ftuan.com
@@ -34829,7 +34808,6 @@ domain:gcchina.com
 domain:gccmgw.com
 domain:gccrcw.com
 domain:gcdcrs.com
-domain:gcexlab3.com
 domain:gcgd.net
 domain:gchao.com
 domain:gchbs.com
@@ -35373,7 +35351,6 @@ domain:gdzp.org
 domain:gdzqrz.com
 domain:gdzrlj.com
 domain:gdzs2018.cc
-domain:gdzs2018.vip
 domain:gdzskj.tech
 domain:gdzsxx.com
 domain:gdztbz.com
@@ -35717,7 +35694,6 @@ domain:gfnormal05ah.com
 domain:gfnormal05ap.com
 domain:gfnormal05aq.com
 domain:gfnormal05ar.com
-domain:gfnormal06ai.com
 domain:gfnormal06as.com
 domain:gfnormal06at.com
 domain:gfnormal07ac.com
@@ -35909,7 +35885,6 @@ domain:ghostxx.com
 domain:ghoxz.com
 domain:ghparking.com
 domain:ghpepower.com
-domain:ghproxy.cc
 domain:ghpym.com
 domain:ghrepower.com
 domain:ghrlib.com
@@ -38073,7 +38048,6 @@ domain:gxasjn.com
 domain:gxawjmy.com
 domain:gxaxjy.com
 domain:gxaxpc.com
-domain:gxb.icu
 domain:gxbaichen.com
 domain:gxbaidu.net
 domain:gxbaidutg.com
@@ -39443,7 +39417,6 @@ domain:gxxyh.net
 domain:gxxyhwhcb.com
 domain:gxxyrbc.com
 domain:gxxyybc.com
-domain:gxxyydl.com
 domain:gxxyzx.com
 domain:gxxzbjy.com
 domain:gxxzbzh.com
@@ -44041,7 +44014,6 @@ domain:hoisen.com
 domain:hojonn.com
 domain:hok5v5.com
 domain:hokai.com
-domain:hokori.online
 domain:hokparts.com
 domain:holder-pharm.com
 domain:holdhr.com
@@ -46819,7 +46791,6 @@ domain:hzins.com
 domain:hzins.net
 domain:hzj7.com
 domain:hzjbzg.com
-domain:hzjcbg.com
 domain:hzjcp.com
 domain:hzjcqczl.com
 domain:hzjcxh.com
@@ -47743,7 +47714,6 @@ domain:idgvc.com
 domain:idianchou.com
 domain:idianfa.com
 domain:idiankj.com
-domain:idianshijia.com
 domain:idiaoyan.com
 domain:idigi.net
 domain:idingju.com
@@ -51323,7 +51293,6 @@ domain:jikexiu.com
 domain:jikexueyuan.com
 domain:jikipedia.com
 domain:jikstatic.com
-domain:jikuai.work
 domain:jilailawyer.com
 domain:jilaoshi.com
 domain:jili20.com
@@ -52279,7 +52248,6 @@ domain:jkllbd.com
 domain:jknanotech.com
 domain:jkouu.com
 domain:jkpan.cc
-domain:jkpj.com
 domain:jkqdl.com
 domain:jkt-tencentclb.cloud
 domain:jkt-tencentclb.com
@@ -56858,6 +56826,7 @@ domain:laizhoujob.com
 domain:laizi.net
 domain:lajoson.com
 domain:lakala.com
+domain:lakecn.com
 domain:lalaba.com
 domain:lalavision.com
 domain:lalawaimai.com
@@ -59193,7 +59162,6 @@ domain:ljk.cc
 domain:ljkangyang.com
 domain:ljkfdx.com
 domain:ljlcd.com
-domain:ljlmdns.com
 domain:ljlqw.com
 domain:ljmeng.site
 domain:ljmyy120.com
@@ -59372,7 +59340,6 @@ domain:lnlawyers.net
 domain:lnldsw.com
 domain:lnlon-zdh.com
 domain:lnlotto.com
-domain:lnme1q1qa.com
 domain:lnmtc.com
 domain:lnmu3h.com
 domain:lnnoo.com
@@ -59895,7 +59862,6 @@ domain:lsij3km.com
 domain:lsit.net
 domain:lsjgcx.com
 domain:lsjiancai.com
-domain:lsjkj.com
 domain:lsjlp8.com
 domain:lsjnwxly.com
 domain:lsjo.com
@@ -60283,7 +60249,6 @@ domain:luxshare-ict.com
 domain:luxtarget.com
 domain:luxuanart.com
 domain:luxuqing.com
-domain:luxury2008.com
 domain:luxurybrandmall.com
 domain:luxurychina.org
 domain:luxurymany.com
@@ -62447,7 +62412,6 @@ domain:metropolohotels.com
 domain:metroshield.com
 domain:metrowatch.net
 domain:metstr.com
-domain:metword.co
 domain:meu95otw4967t.com
 domain:meuicat.com
 domain:meutu.com
@@ -63904,7 +63868,6 @@ domain:moumi.com
 domain:mounriver.com
 domain:mountor.net
 domain:mounui.com
-domain:mousesquadca.org
 domain:mousycoder.com
 domain:moutaichina.com
 domain:mova-tech.com
@@ -64049,7 +64012,6 @@ domain:mscodecloud.com
 domain:msd-facing.com
 domain:msddp.com
 domain:msdkpass.com
-domain:msdn.download.prss.microsoft.com
 domain:msdnwogaosuni.com
 domain:msdnxitong.com
 domain:msdpmarathon.com
@@ -65418,7 +65380,6 @@ domain:neisha.cc
 domain:neitui.com
 domain:neituixiaowangzi.com
 domain:neixiong8.net
-domain:neko.pub
 domain:nekoarch.cc
 domain:nellit.info
 domain:nellit.net
@@ -67333,7 +67294,6 @@ domain:nuantong8.com
 domain:nuanxinhm.com
 domain:nuanyuehanxing.com
 domain:nubb.com
-domain:nubia.cc
 domain:nubia.com
 domain:nubia.mobi
 domain:nucc.com
@@ -67647,7 +67607,6 @@ domain:ocpuritech.com
 domain:ocr.lenovo.com
 domain:ocsjs.com
 domain:ocsp.globalsign.com
-domain:ocsp.us.cdnetworks.com
 domain:ocsp2.globalsign.com
 domain:ocssaas.com
 domain:oct-asia.com
@@ -69009,7 +68968,6 @@ domain:parkyardhotel.com
 domain:parsein.com
 domain:partinchina.com
 domain:partner-group.com
-domain:partner.cdnetworks.com
 domain:partnerboost.com
 domain:party68.com
 domain:pasertech.com
@@ -69158,7 +69116,6 @@ domain:pcsee.org
 domain:pcsfc.com
 domain:pcshou.com
 domain:pct86.com
-domain:pctutu.net
 domain:pctvx.com
 domain:pcw365.com
 domain:pcwatch.com
@@ -70266,7 +70223,6 @@ domain:pp100.com
 domain:pp1o.com
 domain:pp25.com
 domain:pp250.com
-domain:pp30.com
 domain:pp365.com
 domain:pp373.com
 domain:pp51.com
@@ -70321,7 +70277,6 @@ domain:ppparking.net
 domain:pppet.net
 domain:pppie.com
 domain:pppiii.com
-domain:pppoevps.com
 domain:ppppic.com
 domain:ppppoints.com
 domain:ppqrrs.com
@@ -72143,7 +72098,6 @@ domain:qiyu99.com
 domain:qiyuanai.com
 domain:qiyuange.com
 domain:qiyuanxuetang.net
-domain:qiyucloud.com
 domain:qiyuebio.com
 domain:qiyuesuo.com
 domain:qiyujiasu.com
@@ -74495,7 +74449,6 @@ domain:rolipscn.com
 domain:rollupjs.com
 domain:rom100.com
 domain:romantic-ltd.com
-domain:romantic214.com
 domain:romens.cloud
 domain:romhui.com
 domain:romielf.com
@@ -74717,7 +74670,6 @@ domain:rsl.cc
 domain:rslg-china.com
 domain:rsm.download.prss.microsoft.com
 domain:rsmods.cc
-domain:rsmods.me
 domain:rsmods.net
 domain:rsnschina.com
 domain:rsplcdcs.com
@@ -74779,7 +74731,6 @@ domain:rtxplugins.com
 domain:rtxuc.com
 domain:rtyxpt.com
 domain:rtyy.com
-domain:ru5sq.com
 domain:ruan.cloud
 domain:ruanchaomin.com
 domain:ruanduo.com
@@ -75450,7 +75401,6 @@ domain:sanlian-machine.com
 domain:sanlianpump.com
 domain:sanligm.com
 domain:sanlitowel.com
-domain:sanliwenhua.com
 domain:sanlovalve.com
 domain:sanmanuela.com
 domain:sanmanuela.net
@@ -78094,7 +78044,6 @@ domain:shhyanqing.com
 domain:shhyhy.com
 domain:shhzcj.com
 domain:shi-ming.com
-domain:shiabank.com
 domain:shianzhixuan.com
 domain:shibaili.com
 domain:shibangchina.com
@@ -82189,7 +82138,6 @@ domain:suredeliverses.com
 domain:surely.cool
 domain:surerp.com
 domain:surface-microsoftstore.com
-domain:surface.download.prss.microsoft.com
 domain:surface.downloads.prss.microsoft.com
 domain:surfacetreatmentgroup.com
 domain:surfcg.com
@@ -84145,7 +84093,6 @@ domain:taolx.com
 domain:taomanhua.com
 domain:taomee.com
 domain:taomeixie.com
-domain:taomike.com
 domain:taoming.com
 domain:taomingshi.com
 domain:taomingyan.com
@@ -84282,7 +84229,6 @@ domain:tazhe.com
 domain:tazts.com
 domain:tb-whatsapp.com
 domain:tb.biz
-domain:tb4gv2cp5z.com
 domain:tb58.net
 domain:tbaas.tech
 domain:tbadc.com
@@ -85081,7 +85027,6 @@ domain:tesoon.com
 domain:test-cignacmb.com
 domain:test-relay-service.djicdn.com
 domain:test.codata.lenovo.com
-domain:test.qi.lenovo.com
 domain:testbird.com
 domain:testcoo.com
 domain:testeb.com
@@ -87920,7 +87865,6 @@ domain:tyrbw.com
 domain:tyread.com
 domain:tysih.com
 domain:tysj365.com
-domain:tyst.cc
 domain:tyszy.com
 domain:tyt.net
 domain:tytgigty.com
@@ -88362,7 +88306,6 @@ domain:uit-sz.com
 domain:uitab.com
 domain:uitool.net
 domain:uiu.cc
-domain:uiwow.com
 domain:ujakn.com
 domain:ujia007.com
 domain:ujian.cc
@@ -88388,7 +88331,6 @@ domain:ukiea.com
 domain:ukin-tech.com
 domain:ukingtech.com
 domain:ukluhu.com
-domain:ukongm.com
 domain:ukonline2000.com
 domain:ukoo.net
 domain:ukosgolfcart.com
@@ -88675,7 +88617,6 @@ domain:upanok.com
 domain:upanshadu.com
 domain:upantool.com
 domain:upashance.com
-domain:upbiao.com
 domain:upbz.net
 domain:upcave.com
 domain:upcd.org
@@ -91676,7 +91617,6 @@ domain:wenrouge.com
 domain:wenryxu.com
 domain:wensang.com
 domain:wenshaktv.com
-domain:wenshannet.com
 domain:wenshen.net
 domain:wenshendaka.com
 domain:wenshenxiu.com
@@ -92856,7 +92796,6 @@ domain:wmiao.com
 domain:wmidgroup.com
 domain:wmimg.com
 domain:wming.com
-domain:wmintl.com
 domain:wmiyx.com
 domain:wmjk.net
 domain:wmjrc.com
@@ -93176,7 +93115,6 @@ domain:worldnyjx.com
 domain:worldpathclinic.com
 domain:worldpowerliftingchina.com
 domain:worldrobotconference.com
-domain:worldsteel.net
 domain:worldwarner.com
 domain:worldwayhk.com
 domain:worldwu.com
@@ -93395,7 +93333,6 @@ domain:wshbe.com
 domain:wshbzc.com
 domain:wshengda2009.com
 domain:wshenm.com
-domain:wshifen.com
 domain:wshili.com
 domain:wshost.cc
 domain:wshoto.com
@@ -95143,7 +95080,6 @@ domain:xiangpeach.com
 domain:xiangpi.com
 domain:xiangqiai.com
 domain:xiangqianpos.com
-domain:xiangqigame.com
 domain:xiangqin7.com
 domain:xiangqishan.com
 domain:xiangqu.com
@@ -95251,7 +95187,6 @@ domain:xianyuwang.com
 domain:xianyuyouxi.com
 domain:xianzhanget.com
 domain:xianzhi.net
-domain:xianzhice.com
 domain:xianzhid.com
 domain:xianzhongwang.com
 domain:xianzidaer.com
@@ -95424,7 +95359,6 @@ domain:xiaoji.com
 domain:xiaoji001.com
 domain:xiaojiaokeji.com
 domain:xiaojiaoyar.com
-domain:xiaojiaoyu.com
 domain:xiaojiaoyu100.com
 domain:xiaojing.work
 domain:xiaojing360.com
@@ -96120,7 +96054,6 @@ domain:xingtan.one
 domain:xingtangzp.com
 domain:xingtu.com
 domain:xingtui520.com
-domain:xinguad.com
 domain:xinguangjian.com
 domain:xinguge.com
 domain:xinguida.com
@@ -96956,7 +96889,6 @@ domain:xmfev.com
 domain:xmfish.com
 domain:xmfls.net
 domain:xmfunny.com
-domain:xmfxgjzx.com
 domain:xmgd.com
 domain:xmgps.com
 domain:xmgsd.com
@@ -97134,7 +97066,6 @@ domain:xn--9swtur5jzql.xn--3ds443g
 domain:xn--9wy264ea.xn--6qq986b3xl
 domain:xn--api-ot5f948r.xn--3ds443g
 domain:xn--app-z69er1jg6opx1e.xn--5tzm5g
-domain:xn--b0t462i.com
 domain:xn--b0tp7p3met2a.com
 domain:xn--b0tp7p3met2a.net
 domain:xn--bjq584at06c.shop
@@ -97250,7 +97181,6 @@ domain:xn--tbtmsj-9x3kw827a.xn--3ds443g
 domain:xn--tfr181fg2az43a.com
 domain:xn--tkr55q2oa097dyxe209c.com
 domain:xn--tlq092au7hsi3a.com
-domain:xn--tlqz3aj77agil76ww4ni2k.com
 domain:xn--tqq89g2tjj5x8xs.com
 domain:xn--uis47lp2cp2g.xn--3bst00m
 domain:xn--vcsu51b3zccpm.com
@@ -104236,7 +104166,6 @@ domain:zgxledu.com
 domain:zgxmlsp.com
 domain:zgxnnews.com
 domain:zgxrjy.com
-domain:zgxsczdldak.com
 domain:zgxue.com
 domain:zgxytc.com
 domain:zgxzhjx.com
@@ -104631,7 +104560,6 @@ domain:zhenggang.org
 domain:zhenggui.com
 domain:zhengguzhishen.com
 domain:zhenghai-ht.com
-domain:zhenghangplc.com
 domain:zhenghangyq.net
 domain:zhenghe.biz
 domain:zhenghewuye.com
@@ -105379,7 +105307,6 @@ domain:zhongzhen56.com
 domain:zhongzhenjiaoyu.com
 domain:zhongzhensen.com
 domain:zhongzhi-faqian.com
-domain:zhongzhide.com
 domain:zhongzhifaqian.com
 domain:zhongzhiiov.com
 domain:zhongzhilin.com

@@ -9850,12 +9850,9 @@ full:ntdofifreemobile-tgc.cdn.hinet.net
 full:ntdofifreepc-tgc.cdn.hinet.net
 full:ntdofifreetv-tgc.cdn.hinet.net
 full:ntdofifreevcpc-tgc.cdn.hinet.net
-full:ntp-b.nist.gov
-full:ntp-c.colorado.edu
-full:ntp-d.nist.gov
-full:ntp-wwv.nist.gov
 full:ntp.time.nl
 full:ntp.ubuntu.com
+full:ntp.ufe.cz
 full:ntp0.ntp-servers.net
 full:ntp1.ntp-servers.net
 full:ntp1.time.nl
@@ -10052,6 +10049,7 @@ full:static.siege-amazon.com
 full:statics-marketingsites-eas-ms-com.akamaized.net
 full:statics-marketingsites-eus-ms-com.akamaized.net
 full:statics-marketingsites-wcus-ms-com.akamaized.net
+full:stdtime.gov.hk
 full:steambroadcast.akamaized.net
 full:steamcdn-a.akamaihd.net
 full:steamcloudsweden.blob.core.windows.net
@@ -10094,11 +10092,16 @@ full:time-e-wwv.nist.gov
 full:time.apple.com
 full:time.asia.apple.com
 full:time.aws.com
+full:time.chu.nrc.ca
 full:time.cloudflare.com
 full:time.euro.apple.com
 full:time.facebook.com
 full:time.google.com
+full:time.hko.hk
 full:time.nist.gov
+full:time.nrc.ca
+full:time.smg.gov.mo
+full:time.ufe.cz
 full:time.windows.com
 full:time1.facebook.com
 full:time1.google.com
@@ -10143,11 +10146,7 @@ full:ubistatic7-a.akamaihd.net
 full:ubistatic8-a.akamaihd.net
 full:ubistatic9-a.akamaihd.net
 full:ulrichsweb.serialssolutions.com
-full:ut1-time.colorado.edu
 full:ut1-wwv.nist.gov
-full:utcnist.colorado.edu
-full:utcnist2.colorado.edu
-full:utcnist3.colorado.edu
 full:uts-api.itunes.apple.com
 full:ve-dash-uk-live.akamaized.net
 full:ve-uhd-push-uk-live.akamaized.net
@@ -17839,7 +17838,6 @@ ntp.se
 ntp.t.ring.gr.jp
 ntp.tohoku.ac.jp
 ntp.tut.ac.jp
-ntp.ufe.cz
 ntp0.ring.gr.jp
 ntp1.jst.mfeed.ad.jp
 ntp1.plala.or.jp
@@ -20055,6 +20053,8 @@ qwant.com
 qwant.de
 qwant.fr
 qwant.it
+qwen.ai
+qwenlm.ai
 qysg.cc
 qysg7.buzz
 qysg8.buzz
@@ -23418,7 +23418,6 @@ timdir.com
 time-messenger.ru
 time.com
 time.gov
-time.nrc.ca
 timefxapp.com
 timelinestoryteller.com
 timerbank.ru
