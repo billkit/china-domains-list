@@ -547,6 +547,7 @@ domain:business.page
 domain:businessinsider.com
 domain:businesstoday.com.tw
 domain:busu.org
+domain:buygpt.pro
 domain:buzzorange.com
 domain:buzzsprout.com
 domain:bvpn.com
@@ -789,6 +790,7 @@ domain:codeshare.io
 domain:codeskulptor.org
 domain:cofacts.tw
 domain:coffeemanga.to
+domain:cohere.com
 domain:coinbase.com
 domain:coinbene.com
 domain:coinex.com
