@@ -868,7 +868,6 @@ domain:0cname.com
 domain:0cokid18352.xin
 domain:0cqpj504251.xin
 domain:0d.work
-domain:0d263788316151cb.com
 domain:0daily.com
 domain:0ddvic16247.xin
 domain:0de41y26132.xin
@@ -3731,7 +3730,6 @@ domain:36qp.com
 domain:36rv3j3.shop
 domain:36ve.net
 domain:36yc.com
-domain:37.cc
 domain:37.com
 domain:37021.com
 domain:370fd.com
@@ -3821,7 +3819,6 @@ domain:38blog.com
 domain:38ejed.com
 domain:38film.com
 domain:38hack.com
-domain:38hot.net
 domain:38hp.com
 domain:38hzt.com
 domain:38mhw.com
@@ -4048,7 +4045,6 @@ domain:3uww.cc
 domain:3uww.com
 domain:3v.do
 domain:3vjia.com
-domain:3wcoffee.com
 domain:3wen.com
 domain:3wfocus.com
 domain:3wft.com
@@ -5936,7 +5932,6 @@ domain:5i366.com
 domain:5i591.com
 domain:5i5aj.com
 domain:5i5j.com
-domain:5i5t.com
 domain:5i65.com
 domain:5i9u.com
 domain:5iag.com
@@ -6046,7 +6041,6 @@ domain:5u5u5u5u.com
 domain:5ul.com
 domain:5umao.com
 domain:5upm.com
-domain:5usport.com
 domain:5uu8.com
 domain:5uyk.com
 domain:5v13.com
@@ -7975,7 +7969,6 @@ domain:93njf0.com
 domain:93sdk.com
 domain:93sem.com
 domain:93soso.com
-domain:93trf.com
 domain:93tyy.com
 domain:93wgames.com
 domain:93yo.com
@@ -11868,7 +11861,6 @@ domain:atanyu.com
 domain:ataokeji.com
 domain:atatech.org
 domain:atats.shop
-domain:atb.so
 domain:atbug.com
 domain:atc-sh.com
 domain:atcc360.com
@@ -13103,7 +13095,6 @@ domain:banzouzhizuo.com
 domain:bao-fang.com
 domain:bao-hulu.com
 domain:bao12333.com
-domain:bao369.com
 domain:baoanbi.com
 domain:baoanchina.com
 domain:baoangold.com
@@ -16654,7 +16645,6 @@ domain:byqpx.com
 domain:byqsc.net
 domain:byr-navi.com
 domain:byr.cc
-domain:byr.wiki
 domain:byrhkj.com
 domain:bys120.com
 domain:bysb.net
@@ -16926,7 +16916,6 @@ domain:c631dlc0br.com
 domain:c6c.com
 domain:c6n708.ren
 domain:c7032.com
-domain:c705e5bdb71ae01d.com
 domain:c7197.com
 domain:c7200.com
 domain:c7233.com
@@ -25354,7 +25343,6 @@ domain:d.codata.lenovo.com
 domain:d.design
 domain:d00.net
 domain:d03jd.com
-domain:d0be5a65855b67f1.com
 domain:d163.net
 domain:d17.cc
 domain:d1cm.com
@@ -25656,7 +25644,6 @@ domain:dakejie.com
 domain:dakele.com
 domain:dalanyouxi.com
 domain:dalao.net
-domain:dalaosz.com
 domain:daleigroup.com
 domain:dali-group.com
 domain:dalian-chuanpiao.com
@@ -27875,7 +27862,6 @@ domain:dnsfox.net
 domain:dnsgtm.com
 domain:dnsgulf.net
 domain:dnsh6666.com
-domain:dnshe.com
 domain:dnsidentity.com
 domain:dnsinside.net
 domain:dnsip.com
@@ -29394,7 +29380,6 @@ domain:e-byte.com
 domain:e-cbest.com
 domain:e-celap.com
 domain:e-chinalife.com
-domain:e-cig-market.com
 domain:e-ciie.com
 domain:e-cloudstore.com
 domain:e-cookies.net
@@ -29493,7 +29478,6 @@ domain:e7lang.com
 domain:e7wan.com
 domain:e7wei.com
 domain:e7z.net
-domain:e81fd4b49ca5e6a4.com
 domain:e836g.com
 domain:e88u.com
 domain:e890.com
@@ -31925,7 +31909,6 @@ domain:fasensor.com
 domain:fashaoyou.net
 domain:fashilawfirm.com
 domain:fashionan.com
-domain:fashionszshow.com
 domain:fashiontrenddigest.com
 domain:fashuounion.com
 domain:fasionchan.com
@@ -34338,7 +34321,6 @@ domain:g59p.com
 domain:g5h.com
 domain:g5h4.com
 domain:g5kj.com
-domain:g768r.com
 domain:g7c3wqc.cc
 domain:g80mx.com
 domain:g8hh.com
@@ -35447,7 +35429,6 @@ domain:gegame.site
 domain:gegeailu.org
 domain:gegedao.com
 domain:gegejia.com
-domain:gegeselect.hk
 domain:gegeyingshi.com
 domain:gehope.com
 domain:gehua.com
@@ -38897,7 +38878,6 @@ domain:gxlzzh.net
 domain:gxma123.com
 domain:gxmacc.com
 domain:gxmailu.com
-domain:gxmanyy.com
 domain:gxmaocai.com
 domain:gxmbh.com
 domain:gxmbs.com
@@ -41084,7 +41064,6 @@ domain:haohanjx.com
 domain:haohanpower.tech
 domain:haohanstar.com
 domain:haohanxinyu.com
-domain:haohaodoc.com
 domain:haohaowan.com
 domain:haohaowan.net
 domain:haohaoxiuche.com
@@ -44044,7 +44023,6 @@ domain:homeedgeserver.lenovo.com
 domain:homeinframes.com
 domain:homeinmists.com
 domain:homeinns.com
-domain:homeintour.com
 domain:homekeji.com
 domain:homeking365.com
 domain:homekingcdn.com
@@ -44456,7 +44434,6 @@ domain:hourui-arch.net
 domain:house086.com
 domain:house178.com
 domain:house365.com
-domain:house5.net
 domain:house510.com
 domain:house86.com
 domain:houseimg.com
@@ -54504,7 +54481,6 @@ domain:kaifaxueyuan.com
 domain:kaifayun.com
 domain:kaifu.com
 domain:kaifu1.com
-domain:kaifubiao.com
 domain:kaifubiao123.com
 domain:kaigao.com
 domain:kaige68.com
@@ -55813,7 +55789,6 @@ domain:koncoo.com
 domain:konekomoe.com
 domain:konfan.net
 domain:kongai.org
-domain:kongapi.com
 domain:kongbai.fun
 domain:kongdao.com
 domain:kongfz.com
@@ -56395,7 +56370,6 @@ domain:kungfuenglish.com
 domain:kungfumars.com
 domain:kunguankeji.com
 domain:kunguanyx.net
-domain:kunjuke.com
 domain:kunkkawu.com
 domain:kunkundev.com
 domain:kunkunyu.com
@@ -61336,7 +61310,6 @@ domain:manzhan.com
 domain:manzu365.com
 domain:manzuo.com
 domain:manzuocaipu.com
-domain:manzx.com
 domain:mao-shen.com
 domain:mao.fan
 domain:mao35.com
@@ -64824,7 +64797,6 @@ domain:nail-auto.com
 domain:nails7.com
 domain:naimal.com
 domain:naimei.com
-domain:nainiu23.site
 domain:nainiu28.online
 domain:nainiu30.cloud
 domain:nainiu30.website
@@ -69381,7 +69353,6 @@ domain:pharmproc.com
 domain:pharmzs.com
 domain:pharnexcloud.com
 domain:pharscin.com
-domain:phaser-china.com
 domain:phb01.com
 domain:phb123.com
 domain:phedu.net
@@ -69487,7 +69458,6 @@ domain:piao.com
 domain:piao.tips
 domain:piao88.com
 domain:piao95.com
-domain:piaobing.com
 domain:piaobuy.com
 domain:piaochong.com
 domain:piaocom.com
@@ -84267,7 +84237,6 @@ domain:tcdnvodbak.com
 domain:tcdnvodnew.com
 domain:tcdnvp.com
 domain:tcecps.org
-domain:tced-transsion.com
 domain:tcedshare.com
 domain:tceratronix.com
 domain:tcfhty.com
@@ -86963,7 +86932,6 @@ domain:trthealth.com
 domain:trtpazyz.com
 domain:trucker365.com
 domain:trucklc.com
-domain:trueart.com
 domain:truebuty.com
 domain:truechine.com
 domain:truedian.com
@@ -87974,7 +87942,6 @@ domain:u58.com
 domain:u581.com
 domain:u5nm5uvh1w.com
 domain:u5wan.com
-domain:u69cn.com
 domain:u6ex.com
 domain:u72.net
 domain:u77.games
@@ -88821,7 +88788,6 @@ domain:uukkuu.com
 domain:uuliaoning.com
 domain:uulucky.com
 domain:uulux.com
-domain:uumachine.com
 domain:uume.com
 domain:uumeitu.com
 domain:uumnu.com
@@ -94275,7 +94241,6 @@ domain:xa-online.com
 domain:xa-psj.com
 domain:xa.com
 domain:xa189.net
-domain:xa4.com
 domain:xa8yuan.com
 domain:xa9t.com
 domain:xaaycz.com
@@ -99372,7 +99337,6 @@ domain:yezizx.com
 domain:yf-ec.com
 domain:yf-zs.com
 domain:yf0008168.com
-domain:yf520.com
 domain:yf77.com
 domain:yfa399.com
 domain:yfanad.com
@@ -101222,7 +101186,6 @@ domain:youkua.net
 domain:youkud.com
 domain:youkuimg.icu
 domain:youkupic.com
-domain:youkuyouku.pro
 domain:youlai.tech
 domain:youlanw.com
 domain:youle55.com
@@ -103273,6 +103236,7 @@ domain:z668.net
 domain:z6e.com
 domain:z7xz.com
 domain:z888.net
+domain:z8api.com
 domain:z8q.cc
 domain:z9cdn.com
 domain:za-cosmetics.com
@@ -105426,7 +105390,6 @@ domain:zhuishu.la
 domain:zhuishukan.com
 domain:zhuishushenqi.com
 domain:zhuishuwang.com
-domain:zhuishuyun.com
 domain:zhuitiankeji.com
 domain:zhuiwan.org
 domain:zhuiyi.ai
@@ -107011,7 +106974,6 @@ domain:zsbeike.com
 domain:zsboai.com
 domain:zsbqgz.com
 domain:zsbsoft.com
-domain:zsbyw.com
 domain:zsc-group.com
 domain:zscbd.com
 domain:zscch.com
