@@ -9543,7 +9543,11 @@ full:adobeereg.com
 full:afa7f374f51cc8991.awsglobalaccelerator.com
 full:agb9r0ad.qllfkl.com
 full:ai.google.dev
+full:aicode.clients.google.com
+full:aicode.clients6.google.com
+full:alkalicore-pa.clients.google.com
 full:alkalicore-pa.clients6.google.com
+full:alkalimakersuite-pa.clients.google.com
 full:alkalimakersuite-pa.clients6.google.com
 full:alt1-mtalk.google.com
 full:alt2-mtalk.google.com
@@ -9559,6 +9563,7 @@ full:angle.com.tw
 full:anime-rule34-world.b-cdn.net
 full:antigravity-pa.googleapis.com
 full:antigravity.googleapis.com
+full:antigravity.static.usercontent.goog
 full:aod-pod-uk-live.akamaized.net
 full:api-p.videomarket.jp
 full:api.viu.now.com
@@ -10171,6 +10176,7 @@ full:vscode.blob.core.windows.net
 full:vscode.search.windows.net
 full:vsmarketplacebadge.apphb.com
 full:wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+full:webchannel-alkalimakersuite-pa.clients.google.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com
 full:weblive-hamivideo.cdn.hinet.net
 full:weblivea-hamivideo.cdn.hinet.net
@@ -20055,6 +20061,7 @@ qwant.de
 qwant.fr
 qwant.it
 qwen.ai
+qwen.com
 qwenlm.ai
 qysg.cc
 qysg7.buzz
