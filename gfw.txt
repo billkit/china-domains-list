@@ -208,6 +208,9 @@ domain:anonymouse.org
 domain:anthonycalzadilla.com
 domain:anthropic.auth0.com
 domain:anthropic.com
+domain:antigravity-auto-updater-974169037036.us-central1.run.app
+domain:antigravity-unleash.goog
+domain:antigravity.google
 domain:antiwave.net
 domain:antpool.com
 domain:anuneko.com
@@ -1952,7 +1955,6 @@ domain:hybrid-analysis.com
 domain:hyperbeam.com
 domain:hyperrate.com
 domain:hypothes.is
-domain:hysteria.network
 domain:i-scmp.com
 domain:i.111666.best
 domain:i.lithium.com
