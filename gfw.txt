@@ -1076,6 +1076,7 @@ domain:eesti.ee
 domain:eevpn.com
 domain:efksoft.com
 domain:efukt.com
+domain:ehgt.org
 domain:eic-av.com
 domain:eireinikotaerukai.com
 domain:eksisozluk.com
@@ -2087,6 +2088,7 @@ domain:itch.io
 domain:itemfix.com
 domain:itiger.com
 domain:itigerup.com
+domain:itsacg.com
 domain:itshidden.com
 domain:itweet.net
 domain:iuhrdf.org
@@ -2655,6 +2657,7 @@ domain:nfsc.press
 domain:nfscofficial.com
 domain:nftstorage.link
 domain:nga.mil
+domain:nhentai.com
 domain:nhentai.net
 domain:nic.cz.cc
 domain:nic.gov
